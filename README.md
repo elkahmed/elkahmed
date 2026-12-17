@@ -17,6 +17,6 @@ Looking for a 6-month final internship starting March 2027.
 - [PartiKar](https://github.com/yr16000/PartiKar): car rental web app, React and Spring Boot (team project)
 - [Projet-IHM](https://github.com/yr16000/Projet-IHM): grid game in JavaFX with a map editor and saves (team project)
 
-**Tools:** Python, PyTorch, C++, Java, SQL, React, Docker, Git
+**Tools:** Python, PyTorch, C, C++, Java, Spring Boot, SQL, React, Docker, Git
 
 [LinkedIn](https://www.linkedin.com/in/ahmed-el-khouly-a36573355)
